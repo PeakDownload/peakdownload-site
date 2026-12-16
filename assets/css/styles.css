@@ -232,6 +232,14 @@ ul { margin: 0; padding: 0; list-style: none; }
 .home-product__art img { width: 100%; height: auto; object-fit: contain; }
 .home-product__art--wide { width: 100%; }
 .home-product__art--portrait { width: min(100%, 380px); justify-self: center; }
+.home-product__art--gameiq {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 110px), 1fr));
+  align-items: center; gap: clamp(8px, 1.6vw, 18px);
+  width: min(100%, 660px); padding: clamp(16px, 2vw, 24px); justify-self: center;
+}
+.home-product__art--gameiq img { display: block; min-width: 0; }
+.home-product__art--gameiq img:first-child { transform: translateY(-8px); }
+.home-product__art--gameiq img:last-child { transform: translateY(8px); }
 .home-product--reverse .home-product__copy { justify-self: end; }
 .home-company { padding-top: 72px; }
 .products-hero { padding-top: 34px; padding-bottom: 20px; }
@@ -363,6 +371,8 @@ ul { margin: 0; padding: 0; list-style: none; }
   .home-product__copy h2 { max-width: 15ch; }
   .home-product__copy .button { margin-top: 24px; }
   .home-product__art { border-radius: 22px; }
+  .home-product__art--gameiq img:first-child { transform: translateY(-4px); }
+  .home-product__art--gameiq img:last-child { transform: translateY(4px); }
   .directory-row, .directory-row--reverse { gap: 22px; padding: 30px 0; }
   .directory-row__copy h2 { max-width: 17ch; }
   .directory-row__copy .button { margin-top: 20px; }
